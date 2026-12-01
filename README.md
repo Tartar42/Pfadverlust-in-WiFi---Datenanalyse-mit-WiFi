@@ -1,4 +1,4 @@
-# Pfadverlust-in-WiFi---Datenanalyse-mit-WiFi
+# Pfadverlust in WiFi - Datenanalyse mit WiFi
 
 Praktikumsaufgabe des Moduls Kommunikationsnetzwerke.
 
